@@ -1,0 +1,87 @@
+{
+  "project_info": {
+    "project_number": "126791518922",
+    "firebase_url": "https://entc-dept-app-student-default-rtdb.firebaseio.com",
+    "project_id": "entc-dept-app-student",
+    "storage_bucket": "entc-dept-app-student.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126791518922:android:aca6c20f8a9921ac154233",
+        "android_client_info": {
+          "package_name": "com.Demo.entc_dept_app_student"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9-oBPoW7TYmYkNu_zS54MyNmCwu1nHt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126791518922:android:30eb8b8b72f05b24154233",
+        "android_client_info": {
+          "package_name": "com.Final.entc_dept_app_student_final"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9-oBPoW7TYmYkNu_zS54MyNmCwu1nHt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126791518922:android:f5bb2bef047d7435154233",
+        "android_client_info": {
+          "package_name": "com.example.entc_dept_app_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9-oBPoW7TYmYkNu_zS54MyNmCwu1nHt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126791518922:android:8559b921651777d9154233",
+        "android_client_info": {
+          "package_name": "com.example.entc_dept_app_student"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9-oBPoW7TYmYkNu_zS54MyNmCwu1nHt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
